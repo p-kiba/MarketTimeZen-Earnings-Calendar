@@ -1,5 +1,20 @@
 {
   "companyName": "Walmart Inc.",
+  "FY2027Q3": {
+    "revenue": 188835000000,
+    "netIncome": 4945000000,
+    "epsDiluted": 0.62,
+    "grossProfit": 47832000000,
+    "grossMargin": 0.2533,
+    "operatingCashFlow": 9726000000,
+    "fiscalYear": 2027,
+    "fiscalQuarter": 3,
+    "form": "10-Q",
+    "startDate": "2026-08-01",
+    "endDate": "2026-10-31",
+    "filedDate": "2026-11-30",
+    "accessionNumber": "0000104169-26-000174"
+  },
   "FY2027Q2": {
     "revenue": 187937000000,
     "netIncome": 6366000000,
@@ -584,20 +599,5 @@
     "endDate": "2017-01-31",
     "filedDate": "2017-03-31",
     "accessionNumber": "0000104169-17-000021"
-  },
-  "FY2017Q3": {
-    "revenue": 118179000000,
-    "netIncome": 3034000000,
-    "epsDiluted": 0.98,
-    "grossProfit": 30695000000,
-    "grossMargin": 0.2597,
-    "operatingCashFlow": 4713000000,
-    "fiscalYear": 2017,
-    "fiscalQuarter": 3,
-    "form": "10-Q",
-    "startDate": "2016-08-01",
-    "endDate": "2016-10-31",
-    "filedDate": "2016-12-01",
-    "accessionNumber": "0000104169-16-000140"
   }
 }
