@@ -1,5 +1,20 @@
 {
   "companyName": "Salesforce, Inc.",
+  "FY2027Q3": {
+    "revenue": 11630000000,
+    "netIncome": 2034000000,
+    "epsDiluted": 2.47,
+    "grossProfit": 9049000000,
+    "grossMargin": 0.7781,
+    "operatingCashFlow": 1634000000,
+    "fiscalYear": 2027,
+    "fiscalQuarter": 3,
+    "form": "10-Q",
+    "startDate": "2026-08-01",
+    "endDate": "2026-10-31",
+    "filedDate": "2026-12-03",
+    "accessionNumber": "0001108524-26-000260"
+  },
   "FY2027Q2": {
     "revenue": 11345000000,
     "netIncome": 3526000000,
@@ -584,20 +599,5 @@
     "endDate": "2013-07-31",
     "filedDate": "2013-08-30",
     "accessionNumber": "0001193125-13-354101"
-  },
-  "FY2013Q1": {
-    "revenue": 892633000,
-    "netIncome": -67721000,
-    "epsDiluted": -0.12,
-    "grossProfit": 683639000,
-    "grossMargin": 0.7659,
-    "operatingCashFlow": 283189000,
-    "fiscalYear": 2013,
-    "fiscalQuarter": 1,
-    "form": "10-Q",
-    "startDate": "2013-02-01",
-    "endDate": "2013-04-30",
-    "filedDate": "2013-05-24",
-    "accessionNumber": "0001193125-13-235664"
   }
 }
