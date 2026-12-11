@@ -1,5 +1,20 @@
 {
   "companyName": "NVIDIA CORP",
+  "FY2027Q3": {
+    "revenue": 115844000000,
+    "netIncome": 65287000000,
+    "epsDiluted": 2.7,
+    "grossProfit": 86676000000,
+    "grossMargin": 0.7482,
+    "operatingCashFlow": 48254000000,
+    "fiscalYear": 2027,
+    "fiscalQuarter": 3,
+    "form": "10-Q",
+    "startDate": "2026-07-27",
+    "endDate": "2026-10-25",
+    "filedDate": "2026-12-09",
+    "accessionNumber": "0001045810-26-000101"
+  },
   "FY2027Q2": {
     "revenue": 96221000000,
     "netIncome": 59688000000,
@@ -584,20 +599,5 @@
     "endDate": "2016-05-01",
     "filedDate": "2016-05-25",
     "accessionNumber": "0001045810-16-000275"
-  },
-  "FY2016Q4": {
-    "revenue": 1401000000,
-    "netIncome": 208000000,
-    "epsDiluted": 0.35,
-    "grossProfit": 790000000,
-    "grossMargin": 0.5639,
-    "operatingCashFlow": 511000000,
-    "fiscalYear": 2016,
-    "fiscalQuarter": 4,
-    "form": "10-K",
-    "startDate": "2015-10-25",
-    "endDate": "2016-01-31",
-    "filedDate": "2016-03-17",
-    "accessionNumber": "0001045810-16-000205"
   }
 }
