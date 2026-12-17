@@ -1,5 +1,20 @@
 {
   "companyName": "COSTCO WHOLESALE CORP /NEW",
+  "FY2027Q1": {
+    "revenue": 75767000000,
+    "netIncome": 2514000000,
+    "epsDiluted": 5.66,
+    "grossProfit": 9765000000,
+    "grossMargin": 0.1289,
+    "operatingCashFlow": 5426000000,
+    "fiscalYear": 2027,
+    "fiscalQuarter": 1,
+    "form": "10-Q",
+    "startDate": "2026-08-31",
+    "endDate": "2026-11-22",
+    "filedDate": "2026-12-16",
+    "accessionNumber": "0000909832-26-000185"
+  },
   "FY2026Q4": {
     "revenue": 95723000000,
     "netIncome": 2998000000,
@@ -584,20 +599,5 @@
     "endDate": "2016-11-20",
     "filedDate": "2016-12-16",
     "accessionNumber": "0000909832-16-000040"
-  },
-  "FY2016Q4": {
-    "revenue": 36560000000,
-    "netIncome": 779000000,
-    "epsDiluted": 1.76,
-    "grossProfit": null,
-    "grossMargin": null,
-    "operatingCashFlow": null,
-    "fiscalYear": 2016,
-    "fiscalQuarter": 4,
-    "form": "10-K",
-    "startDate": "2016-05-08",
-    "endDate": "2016-08-28",
-    "filedDate": "2016-10-12",
-    "accessionNumber": "0000909832-16-000032"
   }
 }
